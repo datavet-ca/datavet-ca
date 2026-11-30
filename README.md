@@ -23,6 +23,10 @@ I turn raw operational, field and lab data into clean, reliable reports and dash
 Receipt photos dropped in Google Drive → **Make** scenario → **Taggun OCR API** → structured receipt and line-item tables in Google Sheets → **Power BI** model with keyword-priority product categorisation and a monthly spending / store-price dashboard.
 *Built with [Luisa Vargas](https://github.com/lxvargasg).*
 
+**[Mental health in long-term disability claims](https://github.com/datavet-ca/ltd-mental-health-claims)**: transcribed figures from published insurer reports on the share of LTD claims attributed to mental disorders (Alberta Blue Cross: 33% in 2023, 36% in 2024, 40% in 2025 of new approved claims; other insurers independently published shares around 37–40%, with different definitions). **Python** (pandas, matplotlib), with a source citation on every row.
+
+**[Alberta population growth by component](https://github.com/datavet-ca/alberta-population-components)**: Alberta’s population change from 2015–16 to 2025–26 by component (immigration, interprovincial migration, natural increase, non-permanent residents), and 2025–26 origin provinces. Built from Government of Alberta open data and Statistics Canada tables 17-10-0021-01 and 17-10-0022-01. **Python** (pandas).
+
 ### 🎓 Background
 - Doctor of Veterinary Medicine (DVM), Universidad Nacional de Colombia, 2008. Recognised by Québec's MIFI as equivalent to a Québec baccalauréat (I am not licensed to practise veterinary medicine in Canada; I bring the domain knowledge to data work)
 - Graduate specialization in Public Management (ESAP), including process automation with VBA and Python Selenium
