@@ -31,4 +31,5 @@ Receipt photos dropped in Google Drive → **Make** scenario → **Taggun OCR AP
 
 ### 📫 Contact
 Looking for **Data Analyst, Reporting Analyst or Data Quality** roles in Canada.
+Portfolio: [datavet-ca.github.io](https://datavet-ca.github.io/)
 [LinkedIn: linkedin.com/in/datavet](https://www.linkedin.com/in/datavet)
